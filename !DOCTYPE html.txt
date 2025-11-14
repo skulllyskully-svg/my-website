@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Awesome Website</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Welcome to My Website</h1>
+        <nav>
+            <a href="#facts">Facts</a> |
+            <a href="#politics">Politics</a> |
+            <a href="#travel">Travel</a> |
+            <a href="#tech">Tech</a> |
+            <a href="#nature">Nature</a> |
+            <a href="#education">Education</a>
+        </nav>
+    </header>
+
+    <section id="facts">
+        <h2>Facts</h2>
+        <p>Interesting facts go here.</p>
+    </section>
+
+    <section id="politics">
+        <h2>Politics</h2>
+        <p>Political content goes here.</p>
+    </section>
+
+    <section id="travel">
+        <h2>Travel</h2>
+        <p>Travel guides and tips go here.</p>
+    </section>
+
+    <section id="tech">
+        <h2>Tech</h2>
+        <p>Technology news and articles go here.</p>
+    </section>
+
+    <section id="nature">
+        <h2>Nature</h2>
+        <p>Nature facts and pictures go here.</p>
+    </section>
+
+    <section id="education">
+        <h2>Education</h2>
+        <p>Educational content goes here.</p>
+    </section>
+
+    <footer>
+        <p>© 2025 My Awesome Website</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
